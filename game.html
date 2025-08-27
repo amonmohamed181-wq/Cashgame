@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>اللعبة - كاشك مع تفاحتك</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="style.css" rel="stylesheet" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div>👤 <span id="playerPhone">—</span></div>
+    <div>رصيدك: <strong id="playerPoints">0</strong> نقطة</div>
+    <div><button id="logoutBtn" class="ghost">تسجيل خروج</button></div>
+  </header>
+
+  <div class="card">
+    <h2>ابدأ اللعبة</h2>
+    <div class="row">
+      <label>الرهان (15 ــ 2000):</label>
+      <input id="betInput" type="number" min="15" max="2000" value="15" />
+      <button id="startBtn">ابدأ</button>
+    </div>
+
+    <div id="levelInfo" class="muted">المستوى: — | المكافأة: —</div>
+    <div id="board" class="board"></div>
+    <div id="status" class="status"></div>
+
+    <div class="row">
+      <button id="rechargeBtn">+ إعادة تعبئة</button>
+      <button id="withdrawBtn">طلب سحب</button>
+      <button id="quickWithdrawBtn">💰 سحب الأرباح المكتسبة</button>
+      <!-- الزر الجديد فقط -->
+      <button id="claimRewardBtn">💎 اكتساب النقاط الجديدة</button>
+    </div>
+  </div>
+</body>
+</html>

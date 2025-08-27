@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>لوحة الإدارة - كاشك مع تفاحتك</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="style.css" rel="stylesheet" />
+  <script defer src="admin.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div>🛡️ إدارة</div>
+    <div><button id="adminLogout" class="ghost">خروج</button></div>
+  </header>
+
+  <div class="card">
+    <h2>اللاعبون</h2>
+    <table class="table" id="playersTable">
+      <thead>
+        <tr><th>رقم</th><th>رصيد</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>طلبات الشحن</h2>
+    <table class="table" id="rechargeTable">
+      <thead>
+        <tr><th>#</th><th>رقم اللاعب</th><th>المبلغ</th><th>من رقم</th><th>صورة</th><th>الحالة</th><th>إجراءات</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>طلبات السحب</h2>
+    <table class="table" id="withdrawTable">
+      <thead>
+        <tr><th>#</th><th>رقم اللاعب</th><th>المبلغ</th><th>رقم كاش</th><th>الحالة</th><th>إجراءات</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</body>
+</html>
